@@ -1,4 +1,3 @@
-streamlit
-sqlglot
-openai
-json
+streamlit>=1.36.0
+sqlglot>=25.0.0
+openai>=1.40.0
