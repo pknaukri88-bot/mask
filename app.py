@@ -491,7 +491,7 @@ with st.sidebar:
     api_key = st.text_input(
         "OpenAI API Key",
         type="password",
-        placeholder="sk-••••••••••••••••••••",
+        placeholder="••••••••••••••••••••",
         help="Used only in this session. Never stored or transmitted."
     )
 
